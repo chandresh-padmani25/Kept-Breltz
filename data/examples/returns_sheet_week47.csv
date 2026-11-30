@@ -1,0 +1,423 @@
+Order No.,Return Dt,Reason (dropdown),Customer comment,QC Grade,SKU
+#BRZ443120,2026-12-01,Size issue,,C,CMT-DUSTYROSE
+#BRZ443123,2026-11-29,Didn't like the product,Colour looks different from the pictures — Sage is more grey than green.,A,CMT-DUSTYROSE
+#BRZ443125,2026-11-25,Other,Changed my mind after ordering in the sale.,A,CMT-NAVY
+#BRZ443132,2026-11-30,Size issue,"Ad said fits up to 16-inch. My 16"" MacBook Pro goes in only if I force it and the zip strains.",A,CMT-DUSTYROSE
+#BRZ443135,2026-11-26,Other,,A,CMT-SAGEGREEN
+#BRZ443138,2026-11-25,Didn't like the product,,A,CMT-BLACK
+#BRZ443141,2026-11-26,Didn't like the product,Bag looks small on me — in the video it looked huge.,A,CMT-SAGEGREEN
+#BRZ443160,2026-12-01,Didn't like the product,,A,CMT-BLACK
+#BRZ443161,2026-11-27,Didn't like the product,,A,CMT-BLACK
+#BRZ443165,2026-11-27,Didn't like the product,,A,CMT-NAVY
+#BRZ443170,2026-11-29,Didn't like the product,,A,CMT-BLACK
+#BRZ443183,2026-11-26,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443190,2026-11-27,Received damaged,Received with a torn poly bag and dirt marks.,B,CMT-SAGEGREEN
+#BRZ443193,2026-12-01,Didn't like the product,The shade in the Instagram video was warmer. This looks dull.,A,CMT-DUSTYROSE
+#BRZ443195,2026-12-01,Didn't like the product,Box was crushed and the bag has a scuff mark.,B,CMT-NAVY
+#BRZ443196,2026-12-01,Didn't like the product,Don't need it anymore.,A,CMT-BLACK
+#BRZ443197,2026-12-01,Didn't like the product,,C,CMT-BLACK
+#BRZ443199,2026-11-30,Size issue,,A,CMT-BLACK
+#BRZ443202,2026-11-26,Size issue,"Bought for my 16"" laptop as advertised. It's a struggle to close.",A,CMT-BLACK
+#BRZ443203,2026-11-25,Size issue,,A,CMT-BLACK
+#BRZ443204,2026-11-25,Other,,C,CMT-BLACK
+#BRZ443208,2026-11-25,Didn't like the product,,A,CMT-BLACK
+#BRZ443213,2026-12-01,Other,,A,CMT-BLACK
+#BRZ443217,2026-11-30,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443219,2026-11-28,Didn't like the product,,A,CMT-BLACK
+#BRZ443225,2026-11-26,Didn't like the product,Bag looks small on me — in the video it looked huge.,A,CMT-BLACK
+#BRZ443226,2026-11-29,Didn't like the product,Zip puller broke on day 3.,B,CMT-DUSTYROSE
+#BRZ443229,2026-11-29,Size issue,Much smaller than the old Commuter my friend has.,A,CMT-BLACK
+#BRZ443231,2026-11-26,Other,,A,CMT-SAGEGREEN
+#BRZ443235,2026-11-30,Other,,A,CMT-SAGEGREEN
+#BRZ443236,2026-11-27,Size issue,"Bought for my 16"" laptop as advertised. It's a struggle to close.",A,CMT-SAGEGREEN
+#BRZ443243,2026-11-28,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ443248,2026-11-26,Other,,A,CMT-SAGEGREEN
+#BRZ443253,2026-11-30,Other,It's smaller than I expected. Looked much bigger in the video.,B,CMT-NAVY
+#BRZ443254,2026-11-25,Received damaged,Box was crushed and the bag has a scuff mark.,B,CMT-BLACK
+#BRZ443257,2026-11-27,Didn't like the product,Size is not what I imagined from the ad. Can't fit my jacket.,A,CMT-SAGEGREEN
+#BRZ443261,2026-12-01,Didn't like the product,Much smaller than the old Commuter my friend has.,B,CMT-NAVY
+#BRZ443262,2026-12-01,Didn't like the product,,A,CMT-NAVY
+#BRZ443265,2026-11-29,Other,,A,CMT-SAGEGREEN
+#BRZ443276,2026-11-25,Other,,A,CMT-DUSTYROSE
+#BRZ443277,2026-12-01,Didn't like the product,Stitching on the strap came loose after a week.,C,CMT-DUSTYROSE
+#BRZ443278,2026-11-29,Size issue,"16 inch laptop not fitting properly, zip is under stress. Want to return.",A,CMT-DUSTYROSE
+#BRZ443281,2026-11-30,Other,Green looks grey indoors. Not what I saw.,B,CMT-BLACK
+#BRZ443283,2026-11-29,Didn't like the product,Small tear near the bottom seam.,C,CMT-SAGEGREEN
+#BRZ443286,2026-11-28,Other,Colour looks different from the pictures — Sage is more grey than green.,A,CMT-DUSTYROSE
+#BRZ443287,2026-11-25,Didn't like the product,Bag looks small on me — in the video it looked huge.,A,CMT-SAGEGREEN
+#BRZ443288,2026-11-29,Size issue,It's smaller than I expected. Looked much bigger in the video.,A,CMT-SAGEGREEN
+#BRZ443289,2026-12-01,Didn't like the product,,A,CMT-BLACK
+#BRZ443294,2026-11-25,Other,"Expected pastel pink, received a muddy rose-brown.",A,CMT-SAGEGREEN
+#BRZ443300,2026-11-26,Size issue,,A,CMT-SAGEGREEN
+#BRZ443303,2026-11-28,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443304,2026-12-01,Didn't like the product,Colour looks different from the pictures — Sage is more grey than green.,B,CMT-SAGEGREEN
+#BRZ443307,2026-11-29,Other,Stitching on the strap came loose after a week.,C,CMT-BLACK
+#BRZ443308,2026-11-29,Didn't like the product,Bag looks small on me — in the video it looked huge.,A,CMT-BLACK
+#BRZ443309,2026-12-01,Didn't like the product,,B,CMT-DUSTYROSE
+#BRZ443317,2026-11-26,Didn't like the product,,A,CMT-BLACK
+#BRZ443320,2026-12-01,Wrong item received,Received Metro instead of Commuter.,A,CMT-SAGEGREEN
+#BRZ443323,2026-11-27,Size issue,,A,CMT-NAVY
+#BRZ443324,2026-11-25,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ443328,2026-11-30,Size issue,,A,CMT-DUSTYROSE
+#BRZ443331,2026-12-01,Didn't like the product,,A,CMT-BLACK
+#BRZ443334,2026-11-29,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443338,2026-11-25,Other,,A,CMT-BLACK
+#BRZ443339,2026-11-30,Didn't like the product,Much smaller than the old Commuter my friend has.,B,CMT-BLACK
+#BRZ443340,2026-11-26,Other,,A,CMT-DUSTYROSE
+#BRZ443342,2026-11-25,Size issue,,A,CMT-DUSTYROSE
+#BRZ443346,2026-11-28,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443349,2026-11-28,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ443353,2026-11-29,Other,,A,CMT-BLACK
+#BRZ443355,2026-11-28,Size issue,"16 inch laptop not fitting properly, zip is under stress. Want to return.",B,CMT-SAGEGREEN
+#BRZ443358,2026-11-28,Didn't like the product,,A,CMT-NAVY
+#BRZ443361,2026-11-27,Didn't like the product,,A,CMT-NAVY
+#BRZ443363,2026-11-27,Didn't like the product,,A,CMT-BLACK
+#BRZ443364,2026-11-26,Didn't like the product,,A,CMT-BLACK
+#BRZ443365,2026-11-25,Other,,A,CMT-DUSTYROSE
+#BRZ443367,2026-12-01,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ443369,2026-12-01,Other,,A,CMT-DUSTYROSE
+#BRZ443370,2026-11-26,Other,,A,CMT-NAVY
+#BRZ443371,2026-11-30,Size issue,It's smaller than I expected. Looked much bigger in the video.,B,CMT-NAVY
+#BRZ443373,2026-11-25,Didn't like the product,,A,CMT-BLACK
+#BRZ443374,2026-11-29,Didn't like the product,"Expected pastel pink, received a muddy rose-brown.",A,CMT-DUSTYROSE
+#BRZ443375,2026-11-28,Other,,A,CMT-BLACK
+#BRZ443381,2026-11-25,Didn't like the product,,A,CMT-NAVY
+#BRZ443384,2026-11-27,Didn't like the product,Box was crushed and the bag has a scuff mark.,C,CMT-NAVY
+#BRZ443389,2026-11-25,Didn't like the product,Much smaller than the old Commuter my friend has.,A,CMT-DUSTYROSE
+#BRZ443393,2026-11-29,Didn't like the product,,A,CMT-BLACK
+#BRZ443396,2026-11-27,Other,"Bought for my 16"" laptop as advertised. It's a struggle to close.",A,CMT-BLACK
+#BRZ443398,2026-11-29,Didn't like the product,"Ad said fits up to 16-inch. My 16"" MacBook Pro goes in only if I force it and the zip strains.",A,CMT-BLACK
+#BRZ443402,2026-11-30,Didn't like the product,,A,CMT-NAVY
+#BRZ443403,2026-11-28,Other,,A,CMT-SAGEGREEN
+#BRZ443404,2026-11-27,Other,,A,CMT-SAGEGREEN
+#BRZ443407,2026-11-25,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ443410,2026-12-01,Received damaged,Box was crushed and the bag has a scuff mark.,C,CMT-NAVY
+#BRZ443416,2026-12-01,Size issue,"Laptop compartment is too tight for my 15.6"" Dell with its sleeve. Expected more room.",A,CMT-SAGEGREEN
+#BRZ443419,2026-11-28,Received damaged,Received with a torn poly bag and dirt marks.,B,CMT-DUSTYROSE
+#BRZ443422,2026-11-29,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443424,2026-11-27,Didn't like the product,,B,CMT-SAGEGREEN
+#BRZ443428,2026-11-27,Received damaged,Box was crushed and the bag has a scuff mark.,C,CMT-BLACK
+#BRZ443432,2026-12-01,Size issue,"Ad said fits up to 16-inch. My 16"" MacBook Pro goes in only if I force it and the zip strains.",A,CMT-BLACK
+#BRZ443433,2026-11-27,Other,"Dusty Rose looks brownish in daylight, not the pink in the reel.",A,CMT-DUSTYROSE
+#BRZ443435,2026-11-30,Received damaged,,C,CMT-SAGEGREEN
+#BRZ443436,2026-11-26,Received damaged,Box was crushed and the bag has a scuff mark.,B,CMT-NAVY
+#BRZ443438,2026-12-01,Didn't like the product,"Expected pastel pink, received a muddy rose-brown.",A,CMT-BLACK
+#BRZ443440,2026-12-01,Wrong item received,Received Metro instead of Commuter.,A,CMT-DUSTYROSE
+#BRZ443447,2026-11-26,Didn't like the product,Changed my mind after ordering in the sale.,A,CMT-BLACK
+#BRZ443450,2026-11-27,Didn't like the product,,B,CMT-SAGEGREEN
+#BRZ443457,2026-12-01,Didn't like the product,,A,CMT-BLACK
+#BRZ443462,2026-11-27,Didn't like the product,,B,CMT-SAGEGREEN
+#BRZ443465,2026-11-27,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ443468,2026-11-30,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443472,2026-12-01,Didn't like the product,,A,CMT-BLACK
+#BRZ443474,2026-11-25,Didn't like the product,"Looked roomy in the reel, but in person it's quite compact for daily office use.",A,CMT-DUSTYROSE
+#BRZ443475,2026-11-25,Didn't like the product,,A,CMT-NAVY
+#BRZ443476,2026-11-30,Size issue,,A,CMT-BLACK
+#BRZ443477,2026-11-25,Didn't like the product,Received with a torn poly bag and dirt marks.,B,CMT-NAVY
+#BRZ443478,2026-12-01,Size issue,Bag looks small on me — in the video it looked huge.,A,CMT-DUSTYROSE
+#BRZ443484,2026-11-25,Didn't like the product,,A,CMT-NAVY
+#BRZ443486,2026-11-29,Didn't like the product,,A,CMT-BLACK
+#BRZ443487,2026-11-25,Other,,A,CMT-DUSTYROSE
+#BRZ443490,2026-11-30,Didn't like the product,,B,CMT-BLACK
+#BRZ443491,2026-11-27,Didn't like the product,,B,CMT-BLACK
+#BRZ443496,2026-11-25,Didn't like the product,Don't need it anymore.,C,CMT-DUSTYROSE
+#BRZ443497,2026-11-28,Size issue,,A,CMT-BLACK
+#BRZ443499,2026-11-30,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ443500,2026-11-27,Didn't like the product,,A,CMT-NAVY
+#BRZ443502,2026-11-30,Didn't like the product,Colour looks different from the pictures — Sage is more grey than green.,A,CMT-DUSTYROSE
+#BRZ443504,2026-11-29,Other,,A,CMT-SAGEGREEN
+#BRZ443509,2026-11-27,Other,,A,CMT-BLACK
+#BRZ443511,2026-12-01,Didn't like the product,"Bought for my 16"" laptop as advertised. It's a struggle to close.",A,CMT-DUSTYROSE
+#BRZ443512,2026-12-01,Other,,A,CMT-NAVY
+#BRZ443513,2026-12-01,Didn't like the product,,A,CMT-BLACK
+#BRZ443514,2026-12-01,Other,,A,CMT-SAGEGREEN
+#BRZ443515,2026-11-28,Size issue,,B,CMT-DUSTYROSE
+#BRZ443522,2026-11-27,Other,,A,CMT-BLACK
+#BRZ443528,2026-11-26,Didn't like the product,,C,CMT-NAVY
+#BRZ443531,2026-11-29,Size issue,,A,CMT-SAGEGREEN
+#BRZ443534,2026-11-28,Other,"Laptop compartment is too tight for my 15.6"" Dell with its sleeve. Expected more room.",A,CMT-NAVY
+#BRZ443535,2026-11-28,Received damaged,Received with a torn poly bag and dirt marks.,B,CMT-NAVY
+#BRZ443536,2026-11-28,Didn't like the product,,A,CMT-BLACK
+#BRZ443540,2026-11-30,Didn't like the product,Found another bag I prefer.,A,CMT-NAVY
+#BRZ443546,2026-11-28,Didn't like the product,"Laptop compartment is too tight for my 15.6"" Dell with its sleeve. Expected more room.",A,CMT-NAVY
+#BRZ443548,2026-11-26,Didn't like the product,"Laptop compartment is too tight for my 15.6"" Dell with its sleeve. Expected more room.",A,CMT-BLACK
+#BRZ443549,2026-11-27,Didn't like the product,Colour looks different from the pictures — Sage is more grey than green.,A,CMT-NAVY
+#BRZ443550,2026-11-27,Other,The shade in the Instagram video was warmer. This looks dull.,C,CMT-SAGEGREEN
+#BRZ443555,2026-11-27,Size issue,"Looked roomy in the reel, but in person it's quite compact for daily office use.",A,CMT-BLACK
+#BRZ443558,2026-11-25,Other,Changed my mind after ordering in the sale.,A,CMT-NAVY
+#BRZ443560,2026-11-29,Didn't like the product,Bag looks small on me — in the video it looked huge.,A,CMT-BLACK
+#BRZ443561,2026-11-29,Other,,A,CMT-BLACK
+#BRZ443565,2026-11-27,Other,,A,CMT-SAGEGREEN
+#BRZ443567,2026-11-30,Other,,B,CMT-BLACK
+#BRZ443570,2026-12-01,Didn't like the product,,A,CMT-NAVY
+#BRZ443573,2026-11-28,Didn't like the product,,C,CMT-SAGEGREEN
+#BRZ443577,2026-12-01,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443580,2026-11-26,Didn't like the product,"Ad said fits up to 16-inch. My 16"" MacBook Pro goes in only if I force it and the zip strains.",A,CMT-BLACK
+#BRZ443581,2026-11-28,Didn't like the product,,B,CMT-SAGEGREEN
+#BRZ443583,2026-11-28,Didn't like the product,"Laptop compartment is too tight for my 15.6"" Dell with its sleeve. Expected more room.",A,CMT-BLACK
+#BRZ443584,2026-11-25,Size issue,,A,CMT-BLACK
+#BRZ443592,2026-12-01,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ443593,2026-12-01,Didn't like the product,,A,CMT-BLACK
+#BRZ443597,2026-12-01,Other,Found another bag I prefer.,A,CMT-NAVY
+#BRZ443599,2026-11-25,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443601,2026-11-30,Other,"Dusty Rose looks brownish in daylight, not the pink in the reel.",A,CMT-SAGEGREEN
+#BRZ443607,2026-11-28,Didn't like the product,,C,CMT-BLACK
+#BRZ443611,2026-11-28,Size issue,,A,CMT-DUSTYROSE
+#BRZ443612,2026-11-27,Other,Found another bag I prefer.,A,CMT-SAGEGREEN
+#BRZ443616,2026-11-27,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ443958,2026-11-27,Other,,A,VOY-BLACK
+#BRZ443959,2026-11-26,Size issue,,A,VOY-BLACK
+#BRZ443961,2026-11-25,Didn't like the product,,A,VOY-OLIVE
+#BRZ443965,2026-11-28,Didn't like the product,,A,VOY-BLACK
+#BRZ443972,2026-12-01,Wrong item received,"Ordered Navy, received Black.",A,VOY-OLIVE
+#BRZ443973,2026-11-29,Didn't like the product,,A,VOY-OLIVE
+#BRZ443974,2026-11-27,Didn't like the product,,A,VOY-OLIVE
+#BRZ443975,2026-11-27,Didn't like the product,,C,VOY-OLIVE
+#BRZ443977,2026-11-25,Size issue,Much smaller than the old Commuter my friend has.,A,VOY-OLIVE
+#BRZ443978,2026-12-01,Didn't like the product,Much smaller than the old Commuter my friend has.,A,VOY-BLACK
+#BRZ443979,2026-12-01,Didn't like the product,It's smaller than I expected. Looked much bigger in the video.,A,VOY-BLACK
+#BRZ443982,2026-11-26,Didn't like the product,,A,VOY-BLACK
+#BRZ443991,2026-11-28,Size issue,,A,VOY-OLIVE
+#BRZ443996,2026-12-01,Wrong item received,Received Metro instead of Commuter.,B,VOY-OLIVE
+#BRZ443999,2026-11-26,Didn't like the product,,A,VOY-OLIVE
+#BRZ444005,2026-11-30,Didn't like the product,"Looked roomy in the reel, but in person it's quite compact for daily office use.",A,VOY-BLACK
+#BRZ444007,2026-11-25,Didn't like the product,,A,VOY-BLACK
+#BRZ444012,2026-11-26,Received damaged,Received with a torn poly bag and dirt marks.,B,VOY-BLACK
+#BRZ444014,2026-11-25,Didn't like the product,,A,VOY-OLIVE
+#BRZ444017,2026-11-26,Other,,A,VOY-BLACK
+#BRZ444033,2026-11-29,Didn't like the product,,A,VOY-BLACK
+#BRZ444043,2026-11-27,Didn't like the product,Size is not what I imagined from the ad. Can't fit my jacket.,A,VOY-OLIVE
+#BRZ444048,2026-11-28,Didn't like the product,,A,VOY-BLACK
+#BRZ444058,2026-11-29,Didn't like the product,,A,VOY-BLACK
+#BRZ444059,2026-11-28,Received damaged,Box was crushed and the bag has a scuff mark.,C,VOY-BLACK
+#BRZ444061,2026-11-25,Didn't like the product,Small tear near the bottom seam.,C,VOY-BLACK
+#BRZ444062,2026-11-27,Didn't like the product,,A,VOY-BLACK
+#BRZ444064,2026-12-01,Other,,B,VOY-OLIVE
+#BRZ444065,2026-11-25,Size issue,,B,VOY-OLIVE
+#BRZ444068,2026-12-01,Didn't like the product,Much smaller than the old Commuter my friend has.,A,VOY-BLACK
+#BRZ444069,2026-12-01,Didn't like the product,"Dusty Rose looks brownish in daylight, not the pink in the reel.",A,VOY-BLACK
+#BRZ444073,2026-11-25,Didn't like the product,Don't need it anymore.,A,VOY-BLACK
+#BRZ444075,2026-11-28,Didn't like the product,Bag looks small on me — in the video it looked huge.,A,VOY-OLIVE
+#BRZ444082,2026-11-28,Other,,A,VOY-BLACK
+#BRZ444083,2026-11-30,Received damaged,Received with a torn poly bag and dirt marks.,C,VOY-BLACK
+#BRZ444086,2026-11-27,Didn't like the product,Size is not what I imagined from the ad. Can't fit my jacket.,A,VOY-BLACK
+#BRZ444090,2026-11-25,Other,,B,VOY-BLACK
+#BRZ444099,2026-11-25,Didn't like the product,,A,VOY-BLACK
+#BRZ444101,2026-11-25,Size issue,Bag looks small on me — in the video it looked huge.,A,VOY-BLACK
+#BRZ444106,2026-12-01,Didn't like the product,,A,VOY-BLACK
+#BRZ444107,2026-11-26,Didn't like the product,Bag looks small on me — in the video it looked huge.,C,VOY-BLACK
+#BRZ444108,2026-11-27,Didn't like the product,,A,VOY-OLIVE
+#BRZ444109,2026-12-01,Didn't like the product,Found another bag I prefer.,A,VOY-BLACK
+#BRZ444115,2026-11-26,Size issue,It's smaller than I expected. Looked much bigger in the video.,A,VOY-BLACK
+#BRZ444120,2026-12-01,Size issue,Size is not what I imagined from the ad. Can't fit my jacket.,A,VOY-OLIVE
+#BRZ444127,2026-11-27,Other,Zip puller broke on day 3.,B,VOY-BLACK
+#BRZ444134,2026-11-27,Other,Bag looks small on me — in the video it looked huge.,A,VOY-BLACK
+#BRZ444135,2026-12-01,Size issue,Size is not what I imagined from the ad. Can't fit my jacket.,B,VOY-OLIVE
+#BRZ444136,2026-11-28,Other,,A,VOY-OLIVE
+#BRZ444141,2026-11-26,Size issue,Size is not what I imagined from the ad. Can't fit my jacket.,B,VOY-BLACK
+#BRZ444145,2026-11-26,Other,,A,VOY-BLACK
+#BRZ444156,2026-11-27,Didn't like the product,,A,VOY-OLIVE
+#BRZ444162,2026-11-26,Other,,B,VOY-OLIVE
+#BRZ444163,2026-11-26,Didn't like the product,,A,VOY-BLACK
+#BRZ444166,2026-11-25,Didn't like the product,,A,VOY-OLIVE
+#BRZ444169,2026-11-28,Other,,A,VOY-BLACK
+#BRZ444172,2026-11-25,Didn't like the product,,A,VOY-BLACK
+#BRZ444174,2026-11-29,Other,Small tear near the bottom seam.,C,VOY-OLIVE
+#BRZ444179,2026-12-01,Didn't like the product,,A,VOY-BLACK
+#BRZ444181,2026-11-27,Didn't like the product,,B,VOY-BLACK
+#BRZ444182,2026-12-01,Other,"Looked roomy in the reel, but in person it's quite compact for daily office use.",A,VOY-BLACK
+#BRZ444188,2026-11-28,Other,"Looked roomy in the reel, but in person it's quite compact for daily office use.",B,VOY-BLACK
+#BRZ444193,2026-11-26,Didn't like the product,,A,VOY-OLIVE
+#BRZ444194,2026-11-30,Didn't like the product,Received with a torn poly bag and dirt marks.,C,VOY-OLIVE
+#BRZ444196,2026-11-26,Wrong item received,Received Metro instead of Commuter.,A,VOY-BLACK
+#BRZ444197,2026-11-26,Size issue,,A,VOY-BLACK
+#BRZ444203,2026-11-27,Didn't like the product,"Looked roomy in the reel, but in person it's quite compact for daily office use.",C,VOY-BLACK
+#BRZ444207,2026-11-27,Didn't like the product,,A,VOY-OLIVE
+#BRZ444210,2026-11-27,Size issue,,A,VOY-BLACK
+#BRZ444216,2026-11-30,Didn't like the product,,A,VOY-BLACK
+#BRZ444218,2026-11-25,Didn't like the product,,A,VOY-OLIVE
+#BRZ444221,2026-11-29,Didn't like the product,"Looked roomy in the reel, but in person it's quite compact for daily office use.",A,VOY-BLACK
+#BRZ444222,2026-12-01,Other,,A,VOY-BLACK
+#BRZ444229,2026-11-29,Other,,A,VOY-OLIVE
+#BRZ444230,2026-11-25,Other,,B,VOY-OLIVE
+#BRZ444234,2026-11-26,Didn't like the product,,A,VOY-BLACK
+#BRZ444247,2026-11-29,Didn't like the product,Found another bag I prefer.,A,VOY-OLIVE
+#BRZ444445,2026-11-28,Didn't like the product,Small tear near the bottom seam.,C,MET-GREY
+#BRZ444452,2026-11-30,Didn't like the product,"Received as a gift, already have a backpack.",A,MET-BLACK
+#BRZ444453,2026-11-28,Size issue,"I saw the creator put her laptop, lunch box and bottle in — mine doesn't fit like that.",A,MET-BLACK
+#BRZ444454,2026-11-29,Didn't like the product,Zip puller broke on day 3.,C,MET-BLACK
+#BRZ444459,2026-11-30,Other,Colour looks different from the pictures — Sage is more grey than green.,A,MET-GREY
+#BRZ444461,2026-11-29,Other,,C,MET-GREY
+#BRZ444462,2026-11-26,Didn't like the product,It's smaller than I expected. Looked much bigger in the video.,A,MET-BLACK
+#BRZ444463,2026-11-29,Didn't like the product,,A,MET-BLACK
+#BRZ444469,2026-11-29,Didn't like the product,,A,MET-GREY
+#BRZ444479,2026-11-27,Received damaged,Received with a torn poly bag and dirt marks.,B,MET-BLACK
+#BRZ444490,2026-11-25,Didn't like the product,"16 inch laptop not fitting properly, zip is under stress. Want to return.",A,MET-GREY
+#BRZ444493,2026-11-25,Received damaged,,B,MET-GREY
+#BRZ444495,2026-11-26,Other,Stitching on the strap came loose after a week.,B,MET-BLACK
+#BRZ444499,2026-11-28,Didn't like the product,,A,MET-BLACK
+#BRZ444504,2026-11-26,Other,,A,MET-BLACK
+#BRZ444505,2026-11-27,Didn't like the product,Green looks grey indoors. Not what I saw.,A,MET-BLACK
+#BRZ444508,2026-11-27,Other,,A,MET-GREY
+#BRZ444513,2026-11-30,Wrong item received,Received Metro instead of Commuter.,A,MET-GREY
+#BRZ444514,2026-11-27,Didn't like the product,,A,MET-GREY
+#BRZ444524,2026-11-25,Wrong item received,Received Metro instead of Commuter.,A,MET-GREY
+#BRZ444530,2026-11-29,Didn't like the product,,A,MET-BLACK
+#BRZ444535,2026-11-27,Didn't like the product,,A,MET-GREY
+#BRZ444537,2026-11-26,Didn't like the product,Don't need it anymore.,A,MET-BLACK
+#BRZ444542,2026-12-01,Didn't like the product,,A,MET-BLACK
+#BRZ444545,2026-11-28,Didn't like the product,Changed my mind after ordering in the sale.,A,MET-GREY
+#BRZ444548,2026-12-01,Didn't like the product,"Expected pastel pink, received a muddy rose-brown.",A,MET-BLACK
+#BRZ444549,2026-11-28,Received damaged,Box was crushed and the bag has a scuff mark.,B,MET-BLACK
+#BRZ444553,2026-11-30,Size issue,"Bought for my 16"" laptop as advertised. It's a struggle to close.",A,MET-GREY
+#BRZ444555,2026-11-27,Didn't like the product,Stitching on the strap came loose after a week.,B,MET-GREY
+#BRZ444566,2026-11-25,Wrong item received,Received Metro instead of Commuter.,B,MET-GREY
+#BRZ444567,2026-12-01,Didn't like the product,Small tear near the bottom seam.,C,MET-BLACK
+#BRZ444568,2026-12-01,Didn't like the product,,A,MET-BLACK
+#BRZ444572,2026-11-28,Didn't like the product,,A,MET-GREY
+#BRZ444574,2026-12-01,Other,"Received as a gift, already have a backpack.",A,MET-BLACK
+#BRZ444578,2026-11-30,Wrong item received,Received Metro instead of Commuter.,A,MET-GREY
+#BRZ444604,2026-12-01,Other,,A,MET-BLACK
+#BRZ444606,2026-11-29,Other,,C,MET-BLACK
+#BRZ444620,2026-11-27,Other,,A,MET-BLACK
+#BRZ444623,2026-12-01,Other,,A,MET-BLACK
+#BRZ444626,2026-11-27,Didn't like the product,,A,MET-BLACK
+#BRZ444636,2026-12-01,Other,,A,MET-BLACK
+#BRZ444645,2026-12-01,Didn't like the product,,A,MET-GREY
+#BRZ444653,2026-11-29,Size issue,,C,MET-BLACK
+#BRZ444654,2026-11-28,Didn't like the product,,A,MET-BLACK
+#BRZ444663,2026-11-25,Size issue,"16 inch laptop not fitting properly, zip is under stress. Want to return.",A,MET-BLACK
+#BRZ444669,2026-11-27,Other,"16 inch laptop not fitting properly, zip is under stress. Want to return.",B,MET-BLACK
+#BRZ444686,2026-11-25,Size issue,"Looked roomy in the reel, but in person it's quite compact for daily office use.",A,MET-BLACK
+#BRZ444688,2026-11-26,Other,,A,MET-BLACK
+#BRZ444691,2026-11-28,Size issue,"Looked roomy in the reel, but in person it's quite compact for daily office use.",A,MET-BLACK
+#BRZ444695,2026-11-29,Didn't like the product,,B,MET-BLACK
+#BRZ444696,2026-11-27,Didn't like the product,,B,MET-GREY
+#BRZ444699,2026-11-26,Received damaged,Received with a torn poly bag and dirt marks.,B,MET-BLACK
+#BRZ444702,2026-11-25,Didn't like the product,,B,MET-GREY
+#BRZ444704,2026-11-26,Other,,A,MET-GREY
+#BRZ444705,2026-11-26,Didn't like the product,,A,MET-GREY
+#BRZ444719,2026-11-26,Wrong item received,Received Metro instead of Commuter.,A,MET-BLACK
+#BRZ444723,2026-11-27,Didn't like the product,,A,MET-BLACK
+#BRZ444731,2026-11-26,Didn't like the product,Bag looks small on me — in the video it looked huge.,A,MET-GREY
+#BRZ444733,2026-11-28,Didn't like the product,,A,MET-GREY
+#BRZ444734,2026-11-28,Didn't like the product,,A,MET-BLACK
+#BRZ444740,2026-11-28,Didn't like the product,Don't need it anymore.,A,MET-GREY
+#BRZ444741,2026-11-27,Other,,B,MET-BLACK
+#BRZ444768,2026-11-28,Didn't like the product,,B,MET-GREY
+#BRZ444772,2026-11-26,Didn't like the product,"I saw the creator put her laptop, lunch box and bottle in — mine doesn't fit like that.",A,MET-GREY
+#BRZ444791,2026-11-26,Didn't like the product,"Laptop compartment is too tight for my 15.6"" Dell with its sleeve. Expected more room.",A,MET-GREY
+#BRZ444794,2026-11-29,Didn't like the product,Small tear near the bottom seam.,C,MET-GREY
+#BRZ444800,2026-11-26,Didn't like the product,Zip puller broke on day 3.,B,MET-GREY
+#BRZ444813,2026-11-26,Wrong item received,Received Metro instead of Commuter.,A,MET-GREY
+#BRZ444823,2026-11-26,Didn't like the product,,A,MET-GREY
+#BRZ444825,2026-12-01,Size issue,,A,MET-BLACK
+#BRZ444827,2026-11-25,Other,,A,MET-BLACK
+#BRZ444839,2026-11-28,Other,Zip puller broke on day 3.,C,MET-GREY
+#BRZ444840,2026-11-26,Didn't like the product,"Bought for my 16"" laptop as advertised. It's a struggle to close.",A,MET-GREY
+#BRZ444846,2026-11-28,Other,,A,MET-BLACK
+#BRZ444847,2026-12-01,Didn't like the product,Stitching on the strap came loose after a week.,B,MET-BLACK
+#BRZ444849,2026-11-27,Didn't like the product,"16 inch laptop not fitting properly, zip is under stress. Want to return.",A,MET-BLACK
+#BRZ444851,2026-11-26,Other,,A,MET-BLACK
+#BRZ444854,2026-11-26,Wrong item received,Received Metro instead of Commuter.,A,MET-BLACK
+#BRZ444860,2026-11-30,Other,,A,MET-BLACK
+#BRZ444872,2026-11-28,Didn't like the product,Found another bag I prefer.,C,MET-BLACK
+#BRZ444876,2026-11-27,Other,,A,MET-GREY
+#BRZ444893,2026-11-25,Didn't like the product,,A,MET-GREY
+#BRZ444902,2026-11-27,Didn't like the product,It's smaller than I expected. Looked much bigger in the video.,A,MET-BLACK
+#BRZ444917,2026-12-01,Didn't like the product,Stitching on the strap came loose after a week.,B,MET-GREY
+#BRZ444924,2026-11-29,Other,"Ad said fits up to 16-inch. My 16"" MacBook Pro goes in only if I force it and the zip strains.",A,MET-BLACK
+#BRZ444930,2026-11-30,Other,Small tear near the bottom seam.,B,MET-GREY
+#BRZ444934,2026-12-01,Other,,A,MET-BLACK
+#BRZ444936,2026-11-25,Size issue,,A,MET-BLACK
+#BRZ444938,2026-11-25,Didn't like the product,,B,MET-BLACK
+#BRZ444942,2026-11-26,Received damaged,Received with a torn poly bag and dirt marks.,B,MET-BLACK
+#BRZ444947,2026-11-28,Size issue,Size is not what I imagined from the ad. Can't fit my jacket.,A,MET-GREY
+#BRZ444948,2026-11-28,Didn't like the product,"I saw the creator put her laptop, lunch box and bottle in — mine doesn't fit like that.",A,MET-BLACK
+#BRZ444964,2026-11-29,Didn't like the product,,A,MET-BLACK
+#BRZ444965,2026-11-27,Received damaged,Received with a torn poly bag and dirt marks.,B,MET-BLACK
+#BRZ444967,2026-11-28,Didn't like the product,,A,MET-GREY
+#BRZ444969,2026-11-27,Didn't like the product,Stitching on the strap came loose after a week.,B,MET-BLACK
+#BRZ444975,2026-11-30,Didn't like the product,,B,MET-GREY
+#BRZ444977,2026-12-01,Didn't like the product,Small tear near the bottom seam.,B,MET-BLACK
+#BRZ444980,2026-11-27,Didn't like the product,Bag looks small on me — in the video it looked huge.,A,MET-BLACK
+#BRZ444996,2026-11-26,Other,,A,MET-GREY
+#BRZ444998,2026-11-29,Size issue,"Laptop compartment is too tight for my 15.6"" Dell with its sleeve. Expected more room.",B,MET-BLACK
+#BRZ444999,2026-11-30,Didn't like the product,,A,MET-BLACK
+#BRZ445005,2026-11-25,Other,,A,MET-GREY
+#BRZ445007,2026-11-30,Wrong item received,Received Metro instead of Commuter.,A,MET-BLACK
+#BRZ445011,2026-11-29,Other,,A,MET-BLACK
+#BRZ445012,2026-11-29,Didn't like the product,Found another bag I prefer.,A,MET-GREY
+#BRZ445013,2026-11-29,Didn't like the product,,A,MET-GREY
+#BRZ445039,2026-11-26,Didn't like the product,,A,MET-BLACK
+#BRZ445044,2026-11-27,Didn't like the product,,A,MET-BLACK
+#BRZ445052,2026-11-29,Received damaged,Box was crushed and the bag has a scuff mark.,C,MET-BLACK
+#BRZ445054,2026-12-01,Other,,A,MET-GREY
+#BRZ445056,2026-11-25,Didn't like the product,,A,MET-GREY
+#BRZ445064,2026-11-25,Didn't like the product,,A,MET-BLACK
+#BRZ445065,2026-11-26,Didn't like the product,Zip puller broke on day 3.,C,MET-GREY
+#BRZ445068,2026-11-29,Size issue,,A,MET-GREY
+#BRZ445080,2026-11-25,Didn't like the product,,A,MET-GREY
+#BRZ445084,2026-11-28,Other,"16 inch laptop not fitting properly, zip is under stress. Want to return.",A,MET-GREY
+#BRZ445599,2026-11-29,Didn't like the product,,A,KID-PINK
+#BRZ445602,2026-11-26,Other,,B,KID-PINK
+#BRZ445608,2026-11-25,Received damaged,Box was crushed and the bag has a scuff mark.,B,KID-BLUE
+#BRZ445726,2026-11-25,Didn't like the product,Small tear near the bottom seam.,B,KID-PINK
+#BRZ445737,2026-11-25,Didn't like the product,Stitching on the strap came loose after a week.,B,KID-BLUE
+#BRZ445791,2026-11-30,Didn't like the product,,A,KID-BLUE
+#BRZ445912,2026-12-01,Didn't like the product,Zip puller broke on day 3.,C,KID-BLUE
+#BRZ445928,2026-11-28,Didn't like the product,,B,KID-BLUE
+#BRZ445978,2026-11-28,Other,,B,KID-BLUE
+#BRZ445990,2026-11-25,Didn't like the product,Green looks grey indoors. Not what I saw.,A,KID-BLUE
+#BRZ445993,2026-11-28,Didn't like the product,Stitching on the strap came loose after a week.,B,KID-PINK
+#BRZ446003,2026-12-01,Other,,A,KID-PINK
+#BRZ446012,2026-11-28,Wrong item received,Received Metro instead of Commuter.,A,KID-BLUE
+#BRZ446337,2026-12-08,Size issue,,A,CMT-SAGEGREEN
+#BRZ446338,2026-12-06,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ446344,2026-12-07,Wrong item received,Received Metro instead of Commuter.,A,CMT-SAGEGREEN
+#BRZ446346,2026-12-05,Size issue,"Ad said fits up to 16-inch. My 16"" MacBook Pro goes in only if I force it and the zip strains.",A,CMT-DUSTYROSE
+#BRZ446350,2026-12-04,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ446351,2026-12-08,Didn't like the product,,A,CMT-NAVY
+#BRZ446352,2026-12-02,Wrong item received,"Ordered Navy, received Black.",A,CMT-SAGEGREEN
+#BRZ446354,2026-12-02,Didn't like the product,,A,CMT-BLACK
+#BRZ446358,2026-12-03,Didn't like the product,,A,CMT-NAVY
+#BRZ446359,2026-12-06,Didn't like the product,Size is not what I imagined from the ad. Can't fit my jacket.,A,CMT-BLACK
+#BRZ446360,2026-12-06,Size issue,,A,CMT-BLACK
+#BRZ446363,2026-12-04,Wrong item received,Received Metro instead of Commuter.,B,CMT-NAVY
+#BRZ446365,2026-12-03,Didn't like the product,"16 inch laptop not fitting properly, zip is under stress. Want to return.",A,CMT-SAGEGREEN
+#BRZ446368,2026-12-08,Received damaged,Received with a torn poly bag and dirt marks.,C,CMT-SAGEGREEN
+#BRZ446371,2026-12-08,Didn't like the product,,A,CMT-BLACK
+#BRZ446372,2026-12-04,Didn't like the product,,A,CMT-BLACK
+#BRZ446374,2026-12-02,Didn't like the product,,A,CMT-BLACK
+#BRZ446375,2026-12-02,Didn't like the product,,A,CMT-BLACK
+#BRZ446377,2026-12-08,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ446381,2026-12-06,Didn't like the product,It's smaller than I expected. Looked much bigger in the video.,A,CMT-SAGEGREEN
+#BRZ446383,2026-12-04,Other,,A,CMT-BLACK
+#BRZ446396,2026-12-03,Didn't like the product,"Bought for my 16"" laptop as advertised. It's a struggle to close.",A,CMT-BLACK
+#BRZ446401,2026-12-05,Size issue,Size is not what I imagined from the ad. Can't fit my jacket.,A,CMT-SAGEGREEN
+#BRZ446410,2026-12-02,Other,,A,CMT-DUSTYROSE
+#BRZ446411,2026-12-03,Size issue,,A,CMT-DUSTYROSE
+#BRZ446412,2026-12-07,Didn't like the product,Don't need it anymore.,A,CMT-DUSTYROSE
+#BRZ446421,2026-12-08,Other,,C,CMT-BLACK
+#BRZ446423,2026-12-08,Size issue,,A,CMT-BLACK
+#BRZ446424,2026-12-07,Other,,A,CMT-BLACK
+#BRZ446425,2026-12-06,Didn't like the product,,A,CMT-NAVY
+#BRZ446426,2026-12-06,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ446432,2026-12-08,Other,,A,CMT-DUSTYROSE
+#BRZ446435,2026-12-02,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ446436,2026-12-08,Didn't like the product,,A,CMT-SAGEGREEN
+#BRZ446443,2026-12-07,Other,The shade in the Instagram video was warmer. This looks dull.,A,CMT-DUSTYROSE
+#BRZ446445,2026-12-05,Didn't like the product,"Bought for my 16"" laptop as advertised. It's a struggle to close.",A,CMT-DUSTYROSE
+#BRZ446446,2026-12-03,Wrong item received,Received Metro instead of Commuter.,A,CMT-SAGEGREEN
+#BRZ446449,2026-12-03,Didn't like the product,,B,CMT-NAVY
+#BRZ446454,2026-12-08,Didn't like the product,It's smaller than I expected. Looked much bigger in the video.,A,CMT-DUSTYROSE
+#BRZ446455,2026-12-05,Other,,A,CMT-NAVY
+#BRZ446458,2026-12-08,Didn't like the product,Zip puller broke on day 3.,C,CMT-BLACK
+#BRZ446459,2026-12-04,Other,Green looks grey indoors. Not what I saw.,A,CMT-DUSTYROSE
+#BRZ446460,2026-12-03,Wrong item received,Received Metro instead of Commuter.,A,CMT-DUSTYROSE
+#BRZ446463,2026-12-08,Other,,A,CMT-DUSTYROSE
+#BRZ446465,2026-12-07,Didn't like the product,,C,CMT-NAVY
+#BRZ446466,2026-12-02,Didn't like the product,,A,CMT-DUSTYROSE
+#BRZ446468,2026-12-04,Other,,C,CMT-SAGEGREEN
+#BRZ443132,,Other,,A,CMT
+#BRZ443138,yesterday,Didn't like the product,,A,CMT
