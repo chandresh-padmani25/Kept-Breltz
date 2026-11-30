@@ -1,0 +1,441 @@
+{
+ "product": {
+  "name": "Kept",
+  "tagline": "Sell what you promise. Keep what you sell.",
+  "client": "Breltz Bags",
+  "dataNote": "Sample data — realistic but invented. Replace with Breltz pilot data."
+ },
+ "teams": {
+  "lead": "Leadership",
+  "growth": "Growth & marketing",
+  "cx": "Customer care",
+  "ops": "Operations",
+  "cat": "Catalogue & listings",
+  "fin": "Finance"
+ },
+ "products": {
+  "CMT": {
+   "name": "Commuter 28L",
+   "price": 2799,
+   "cogs": 0.5,
+   "share": 0.3,
+   "litres": 28,
+   "laptop": 15.6,
+   "dims": "46 × 31 × 14 cm",
+   "version": "New version since Feb 2026 — built-in padded laptop compartment (replaced Commuter 30)",
+   "colours": [
+    [
+     "Black",
+     0.45
+    ],
+    [
+     "Sage Green",
+     0.2
+    ],
+    [
+     "Dusty Rose",
+     0.15
+    ],
+    [
+     "Navy",
+     0.2
+    ]
+   ]
+  },
+  "VOY": {
+   "name": "Voyager 40L",
+   "price": 3499,
+   "cogs": 0.5,
+   "share": 0.22,
+   "litres": 40,
+   "laptop": 15.6,
+   "dims": "55 × 35 × 21 cm",
+   "version": "Duffle-backpack hybrid",
+   "colours": [
+    [
+     "Black",
+     0.6
+    ],
+    [
+     "Olive",
+     0.4
+    ]
+   ]
+  },
+  "MET": {
+   "name": "Metro 24L",
+   "price": 2199,
+   "cogs": 0.5,
+   "share": 0.33,
+   "litres": 24,
+   "laptop": 15.6,
+   "dims": "44 × 30 × 13 cm",
+   "version": "Everyday laptop backpack",
+   "colours": [
+    [
+     "Black",
+     0.55
+    ],
+    [
+     "Grey",
+     0.45
+    ]
+   ]
+  },
+  "KID": {
+   "name": "Kids School Bag",
+   "price": 1499,
+   "cogs": 0.5,
+   "share": 0.15,
+   "litres": 18,
+   "laptop": null,
+   "dims": "40 × 29 × 15 cm",
+   "version": "Launched 2025",
+   "colours": [
+    [
+     "Blue",
+     0.55
+    ],
+    [
+     "Pink",
+     0.45
+    ]
+   ]
+  }
+ },
+ "colourHex": {
+  "Black": "#2c2c2e",
+  "Sage Green": "#9caf88",
+  "Dusty Rose": "#c99a9e",
+  "Navy": "#2b3a67",
+  "Olive": "#6b6f3a",
+  "Grey": "#8e8e93",
+  "Blue": "#3d6fd1",
+  "Pink": "#e58fb5"
+ },
+ "ads": {
+  "c1": {
+   "name": "\"What's in my bag\" office video (creator)",
+   "short": "What's-in-my-bag video",
+   "type": "Creator video",
+   "sku": "CMT",
+   "roas": 5.0,
+   "claim": "Laptop, lunch box, bottle and jacket fit with room to spare — filmed on a petite creator with a wide phone lens",
+   "truth": "28 litres. The laptop in the video looks like a 13-inch. On an average-height person the bag looks smaller.",
+   "risk": "Makes the bag look bigger",
+   "launched": "Apr 2026"
+  },
+  "c2": {
+   "name": "Agency carousel — \"Fits up to 16-inch laptops\"",
+   "short": "\"16-inch\" carousel",
+   "type": "Carousel",
+   "sku": "CMT",
+   "roas": 4.6,
+   "claim": "Fits up to 16-inch laptops",
+   "truth": "Fits laptops up to 15.6-inch. A 16-inch goes in only with force and strains the zip.",
+   "risk": "Wrong claim",
+   "launched": "Mar 2026"
+  },
+  "c3": {
+   "name": "Dusty Rose sunset reel (creator, filtered)",
+   "short": "Dusty Rose sunset reel",
+   "type": "Creator reel",
+   "sku": "CMT",
+   "roas": 3.9,
+   "claim": "Warm pink, filmed at sunset with a filter",
+   "truth": "In daylight Dusty Rose looks rose-brown",
+   "risk": "Colour looks different",
+   "launched": "May 2026"
+  },
+  "c4": {
+   "name": "Studio true-size demo (15.6\" laptop, average-height model)",
+   "short": "Studio true-size demo",
+   "type": "Studio video",
+   "sku": "CMT",
+   "roas": 3.3,
+   "claim": "Fits 15.6-inch, shown on an average-height model",
+   "truth": "Matches the product",
+   "risk": "None",
+   "launched": "Jun 2026"
+  },
+  "c5": {
+   "name": "Voyager weekend travel reel",
+   "short": "Voyager travel reel",
+   "type": "Creator video",
+   "sku": "VOY",
+   "roas": 3.3,
+   "claim": "Packs a full week of travel",
+   "truth": "40 litres — enough for 3–4 days for most people",
+   "risk": "Over-promises space",
+   "launched": "Jul 2026"
+  },
+  "c6": {
+   "name": "Metro catalogue ads",
+   "short": "Metro catalogue ads",
+   "type": "Catalogue ads",
+   "sku": "MET",
+   "roas": 3.0,
+   "claim": "Studio photos and dimensions",
+   "truth": "Matches the product",
+   "risk": "None",
+   "launched": "Always on"
+  },
+  "c7": {
+   "name": "Kids back-to-school carousel",
+   "short": "Kids school carousel",
+   "type": "Carousel",
+   "sku": "KID",
+   "roas": 3.4,
+   "claim": "Durable, lightweight school bag",
+   "truth": "Matches the product",
+   "risk": "None",
+   "launched": "Jun 2026"
+  },
+  "c8": {
+   "name": "Sage Green lifestyle reel (warm colour grade)",
+   "short": "Sage Green lifestyle reel",
+   "type": "Creator reel",
+   "sku": "CMT",
+   "roas": 3.5,
+   "claim": "Fresh sage green",
+   "truth": "Looks grey-green indoors",
+   "risk": "Colour looks different",
+   "launched": "Aug 2026"
+  }
+ },
+ "codes": {
+  "WORK15": "Office creators",
+  "ROSE15": "Colour/lifestyle creators",
+  "SAGE15": "Lifestyle creators",
+  "TRAVEL15": "Travel creators"
+ },
+ "tests": {
+  "E1": {
+   "issue": "D1",
+   "team": "growth",
+   "title": "Correct the laptop-size claim in Commuter ads",
+   "type": "Ad test",
+   "hyp": "If the ad says \"fits 15.6-inch\" and shows a real 15.6\" laptop, fewer customers will return the bag for laptop fit — and sales will hold up.",
+   "control": "Other Commuter ads, plus how the \"16-inch\" ad performed before (a wrong claim cannot be kept live as a comparison)",
+   "treat": "Corrected ad: \"Fits laptops up to 15.6-inch\" with a real 15.6\" laptop going in",
+   "primary": "Laptop-fit returns, 30 days after delivery",
+   "guard": "Website conversion · cost per order · profit per ₹1 of ads",
+   "seg": "Website Commuter orders from this ad",
+   "rule": "Roll out if profit per ₹1 of ads is at least as good and conversion drops no more than 5%",
+   "learn": "Accurate laptop claims cut fit returns by more than they cost in sales. New rule: no laptop claim above the product spec."
+  },
+  "E2": {
+   "issue": "D3",
+   "team": "growth",
+   "title": "Show real size on the product page",
+   "type": "Website test (half of visitors)",
+   "hyp": "Photos of the bag on people of different heights, a \"what fits\" photo and the size next to the Buy button will reduce \"smaller than expected\" returns — and may lift sales.",
+   "control": "Today's product page (size hidden in a Specifications tab, PDF size guide)",
+   "treat": "Bag on 3 body heights + laptop-fit photo + size shown above the Buy button",
+   "primary": "Size and laptop-fit returns",
+   "guard": "Website conversion · basket value",
+   "seg": "Website visitors to Commuter and Voyager pages",
+   "rule": "Roll out if returns fall and conversion stays within 1%",
+   "learn": "Real-size photos set the right expectation whatever ad the customer saw."
+  },
+  "E3": {
+   "issue": "D3",
+   "team": "growth",
+   "title": "Add a true-size end card to the \"What's in my bag\" video",
+   "type": "Ad test",
+   "hyp": "Keeping the creator's story but adding a 3-second true-size end card will reduce \"smaller than expected\" returns by more than it reduces sales.",
+   "control": "Original video",
+   "treat": "Same video + 3-second end card: average-height model, real 15.6\" laptop, \"28L · fits 15.6-inch\"",
+   "primary": "Size and laptop-fit returns",
+   "guard": "Clicks · cost per order · profit per ₹1 of ads",
+   "seg": "Website Commuter orders from this video",
+   "rule": "Keep whichever version earns more profit per ₹1 of ads, if conversion drops no more than 5%",
+   "learn": "A true-size end card keeps creator videos effective while cutting size returns. Make it standard."
+  },
+  "E4": {
+   "issue": "D4",
+   "team": "cat",
+   "title": "Fix the Myntra Commuter listing",
+   "type": "Before / after comparison",
+   "hyp": "Replacing the old Commuter 30 photos and \"30 litres\" title will bring Myntra Commuter returns closer to other products on Myntra.",
+   "control": "Other products on Myntra over the same weeks",
+   "treat": "Correct listing: new photos, 28 litres, built-in laptop compartment",
+   "primary": "Myntra Commuter returns compared with other Myntra products",
+   "guard": "Myntra sales",
+   "seg": "Myntra Commuter orders",
+   "rule": "Keep the fix — confirm over two monthly Myntra reports",
+   "learn": "Marketplace listings need a clear owner and an update deadline; old content increases returns."
+  },
+  "E5": {
+   "issue": "D2",
+   "team": "growth",
+   "title": "Show true colours for Sage Green and Dusty Rose",
+   "type": "Website + ad test",
+   "hyp": "An unfiltered daylight colour video on the product page and a true-colour last frame on colour videos will reduce colour returns and \"ordered two colours\" returns.",
+   "control": "Today's product page and filtered colour videos",
+   "treat": "Daylight colour video + colour swatch on the product page; true-colour last frame on creator videos",
+   "primary": "Colour returns",
+   "guard": "Website conversion · colour mix · clicks",
+   "seg": "Website Commuter Sage Green and Dusty Rose orders",
+   "rule": "Roll out if colour returns fall and conversion drops no more than 3%",
+   "learn": "True-colour assets reduce colour returns and two-colour ordering. Required for colour-led videos."
+  },
+  "E6": {
+   "issue": "D6",
+   "team": "lead",
+   "title": "Help sale shoppers choose one colour",
+   "type": "Sale-period test",
+   "hyp": "A colour comparison in the cart plus a free exchange on the second colour will reduce \"ordered two to compare\" returns without upsetting customers.",
+   "control": "Free returns as today",
+   "treat": "Colour comparison in cart + free exchange (store credit by default) on the 2nd colour of the same bag",
+   "primary": "Second-colour returns · profit per visit",
+   "guard": "Conversion · customer satisfaction · complaints",
+   "seg": "Prepaid Commuter orders during sales",
+   "rule": "Choose the version with the best profit per visit while satisfaction holds",
+   "learn": "Helping customers choose before buying reduces two-colour returns without making returns harder."
+  },
+  "E7": {
+   "issue": "D1",
+   "team": "cx",
+   "title": "Send a \"how to fit your laptop\" video on delivery",
+   "type": "Half of deliveries",
+   "hyp": "A 30-second video on delivery day will prevent returns from customers using the wrong compartment.",
+   "control": "No message",
+   "treat": "WhatsApp video + compartment guide on delivery day",
+   "primary": "Laptop-fit returns",
+   "guard": "Opt-outs · customer satisfaction",
+   "seg": "First-time Commuter buyers on the website",
+   "rule": "Roll out if laptop-fit returns fall and fewer than 2% opt out",
+   "learn": "A short fit video on delivery prevents some laptop-fit returns. Keep it for first-time buyers."
+  },
+  "E9": {
+   "issue": "D8",
+   "team": "growth",
+   "title": "Confirm cash-on-delivery orders before shipping",
+   "type": "Checkout test",
+   "hyp": "A WhatsApp confirmation (instead of the ₹49 COD fee) will cut undelivered orders with a smaller loss of sales.",
+   "control": "₹49 COD fee (today)",
+   "treat": "WhatsApp confirmation + small discount for paying online; no COD fee",
+   "primary": "Undelivered COD orders",
+   "guard": "COD conversion · total orders",
+   "seg": "Website cash-on-delivery orders",
+   "rule": "Keep the version with the most profit from delivered orders",
+   "learn": "Confirming COD orders works better than a flat fee."
+  },
+  "E10": {
+   "issue": "D7",
+   "team": "cx",
+   "title": "Clear, guided return reasons",
+   "type": "Roll-out + before / after",
+   "hyp": "Guided reasons (e.g. which laptop size, a photo for damage) will give a clear reason for most returns without slowing customers down.",
+   "control": "Today's 5-option dropdown",
+   "treat": "Guided reasons + optional photo + comment; \"continue return\" always one tap away",
+   "primary": "Returns with a clear reason",
+   "guard": "Time to complete a return · customer satisfaction",
+   "seg": "All website returns",
+   "rule": "Roll out if ≥85% of returns have a clear reason and returns take ≤20 seconds longer",
+   "learn": "With clear reasons on almost every return, weekly trends can be trusted."
+  }
+ },
+ "glossary": [
+  [
+   "Return rate",
+   "Of the orders a customer actually received, how many they sent back. Goal: under 12% on the website."
+  ],
+  [
+   "Never delivered (RTO)",
+   "Orders that never reached the customer — usually cash-on-delivery orders refused at the door or unreachable. Counted separately because the fixes are different."
+  ],
+  [
+   "Not what they expected",
+   "Returns because of size, laptop fit or colour. The bag is fine; it just isn't what the customer pictured."
+  ],
+  [
+   "Changed their mind",
+   "Ordered two colours to compare, no longer needed it, or it was a gift."
+  ],
+  [
+   "Product or delivery problem",
+   "A defect, damage in transit or the wrong item sent."
+  ],
+  [
+   "Came back unused",
+   "The bag passed quality check as new (grade A). A high share points to an expectation problem, not a quality problem."
+  ],
+  [
+   "Profit margin",
+   "Profit left after product cost, shipping, returns, undelivered orders and ad spend, as a share of the sales we keep."
+  ],
+  [
+   "Return cost",
+   "What one return costs compared with the customer keeping the bag: lost profit on the sale, shipping both ways, quality check and repacking, and any repair or discount."
+  ],
+  [
+   "Meta says (per ₹1)",
+   "Sales Meta reports for every ₹1 of ad spend. It counts returned and undelivered orders as sales."
+  ],
+  [
+   "Sales kept (per ₹1)",
+   "Sales left after returns and undelivered orders, for every ₹1 of ad spend."
+  ],
+  [
+   "Profit (per ₹1)",
+   "Profit before ad cost for every ₹1 of ad spend. Below ₹1 means the ad does not pay for itself on the first order."
+  ],
+  [
+   "How sure are we",
+   "How many of an ad's orders can be linked to it for certain (tracked link or discount code). The rest are estimated from Meta's reporting."
+  ],
+  [
+   "Test",
+   "A fair comparison: some customers see today's version, some see the fix. We roll out only if the fix wins and sales are protected."
+  ]
+ ],
+ "sources": [
+  [
+   "Shopify",
+   "Orders, discount codes, ad links, survey answers, return requests",
+   "Order number"
+  ],
+  [
+   "Meta Ads",
+   "Spend and reported sales per ad",
+   "Ad ID"
+  ],
+  [
+   "Unicommerce",
+   "Fulfilment and return processing",
+   "Order number"
+  ],
+  [
+   "Shiprocket",
+   "Delivery status, undelivered orders, shipping cost, pin code",
+   "Order number / AWB"
+  ],
+  [
+   "Freshdesk + call notes",
+   "Customer messages (WhatsApp, email, calls)",
+   "Order number or phone/email match"
+  ],
+  [
+   "Returns sheet",
+   "Quality-check grade and reason for each return",
+   "Order number"
+  ],
+  [
+   "Amazon & Myntra reports",
+   "Marketplace orders, returns and reason codes",
+   "SKU"
+  ],
+  [
+   "Creator code list",
+   "Which creator group uses which discount code",
+   "Discount code"
+  ],
+  [
+   "Cost inputs",
+   "Product cost, shipping and return costs (sample values until Finance shares actuals)",
+   "SKU"
+  ]
+ ]
+}

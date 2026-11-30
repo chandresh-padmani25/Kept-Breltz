@@ -1,0 +1,124 @@
+{
+ "lifecycle": [
+  ["Define", "Name the problem, why it matters and who owns it"],
+  ["Connect data", "Bring in every source the problem needs"],
+  ["Baseline", "Measure where we are today"],
+  ["Find causes", "List the likely causes, with evidence"],
+  ["Fix", "Start the fixes, each owned by a team"],
+  ["Test", "Run a fair test against today's version"],
+  ["Prove", "Roll out only what worked"],
+  ["Monitor", "Keep watching so the problem doesn't come back"]
+ ],
+ "sources": [
+  {"id":"shopify","name":"Shopify","cat":"Store & marketplaces","kind":"api","feeds":["orders","returns"],"col":"#5e8e3e","st":"live","rows":48210,"last":"12 min ago","sched":"Every hour","fields":["Store URL","Admin API access token"]},
+  {"id":"meta","name":"Meta Ads","cat":"Advertising","kind":"api","feeds":["ads"],"col":"#0866ff","st":"live","rows":2904,"last":"1 hr ago","sched":"Every 6 hours","fields":["Ad account ID","System user token"]},
+  {"id":"unicommerce","name":"Unicommerce","cat":"Fulfilment & delivery","kind":"api","feeds":["shipments","returns"],"col":"#f05a28","st":"live","rows":46980,"last":"40 min ago","sched":"Every hour","fields":["Tenant name","API username","API password"]},
+  {"id":"shiprocket","name":"Shiprocket","cat":"Fulfilment & delivery","kind":"api","feeds":["shipments"],"col":"#7c3aed","st":"live","rows":46120,"last":"25 min ago","sched":"Every hour","fields":["API user email","API password"]},
+  {"id":"freshdesk","name":"Freshdesk","cat":"Customer care","kind":"api","feeds":["messages"],"col":"#25c16f","st":"live","rows":9312,"last":"2 hr ago","sched":"Every 6 hours","fields":["Helpdesk domain","API key"]},
+  {"id":"returns_sheet","name":"Returns & QC sheet","cat":"Files & sheets","kind":"file","feeds":["returns"],"col":"#0f9d58","st":"live","rows":6034,"last":"3 days ago","sched":"Weekly upload","fields":[]},
+  {"id":"amazon","name":"Amazon Seller Central","cat":"Store & marketplaces","kind":"api","feeds":["orders","returns"],"col":"#ff9900","st":"live","rows":12480,"last":"6 hr ago","sched":"Daily","fields":["Seller ID","SP-API refresh token"]},
+  {"id":"myntra","name":"Myntra partner report","cat":"Store & marketplaces","kind":"file","feeds":["orders","returns"],"col":"#ff3f6c","st":"stale","rows":5812,"last":"34 days ago","sched":"Monthly upload","fields":[]},
+  {"id":"creators","name":"Creator code list","cat":"Files & sheets","kind":"file","feeds":["codes"],"col":"#af52de","st":"live","rows":38,"last":"9 days ago","sched":"When it changes","fields":[]},
+  {"id":"costs","name":"Cost inputs","cat":"Finance","kind":"manual","feeds":["costs"],"col":"#5e5ce6","st":"manual","rows":14,"last":"Sample values","sched":"Edited in Settings","fields":[]},
+  {"id":"calls","name":"Call notes sheet","cat":"Customer care","kind":"file","feeds":["messages"],"col":"#34aadc","st":"off","fields":[]},
+  {"id":"google","name":"Google Ads","cat":"Advertising","kind":"api","feeds":["ads"],"col":"#4285f4","st":"off","fields":["Customer ID","OAuth sign-in"]},
+  {"id":"ga4","name":"Google Analytics 4","cat":"Website","kind":"api","feeds":["sessions"],"col":"#e37400","st":"off","fields":["Property ID","OAuth sign-in"]},
+  {"id":"whatsapp","name":"WhatsApp Business","cat":"Customer care","kind":"api","feeds":["messages","campaigns"],"col":"#25d366","st":"off","fields":["Business account ID","Access token"]},
+  {"id":"klaviyo","name":"Email (Klaviyo)","cat":"Marketing","kind":"api","feeds":["campaigns"],"col":"#1d1d1f","st":"off","fields":["Private API key"]},
+  {"id":"inventory","name":"Inventory sheet","cat":"Files & sheets","kind":"file","feeds":["inventory"],"col":"#30b0c7","st":"off","fields":[]}
+ ],
+ "connectors": [
+  {"id":"csv","name":"Upload a file","desc":"CSV or TSV from any tool — Excel, Sheets, a marketplace report","kind":"file","col":"#1d1d1f"},
+  {"id":"gsheet","name":"Google Sheet link","desc":"A shared sheet that refreshes on a schedule","kind":"sheet","col":"#0f9d58"},
+  {"id":"db","name":"Database","desc":"BigQuery, Postgres or MySQL — read-only","kind":"db","col":"#5e5ce6"},
+  {"id":"webhook","name":"Send to Kept (webhook)","desc":"Any system can push events to a secure address","kind":"webhook","col":"#ff9f0a"}
+ ],
+ "datasets": {
+  "orders": {"label":"Orders","key":"order_id","desc":"One row per order line","fields":[
+    ["order_id","Order number",1,"id",["order id","order no","order number","order_name","order"]],
+    ["order_date","Order date",1,"date",["date","created at","created_at","order date","placed at"]],
+    ["sku","Product SKU",1,"text",["sku","product","item","product sku","variant sku","style id"]],
+    ["price","Price paid",1,"number",["price","amount","total","line price","selling price","mrp"]],
+    ["channel","Sales channel",0,"text",["channel","source","marketplace","sales channel"]],
+    ["colour","Colour",0,"text",["colour","color","variant"]],
+    ["discount","Discount",0,"number",["discount","discount amount"]],
+    ["payment","Payment method",0,"text",["payment","payment method","gateway","cod","payment mode"]],
+    ["customer_id","Customer ID",0,"id",["customer","customer id","email","phone"]],
+    ["ad_id","Ad ID (from link)",0,"id",["ad id","utm_content","utm content","ad"]],
+    ["discount_code","Discount code",0,"text",["discount code","coupon","code","promo"]]]},
+  "returns": {"label":"Returns","key":"order_id","desc":"One row per returned item","fields":[
+    ["order_id","Order number",1,"id",["order id","order no","order number","order","order no."]],
+    ["return_date","Return date",1,"date",["return date","return dt","date","returned on","created"]],
+    ["reason","Return reason",1,"text",["reason","return reason","reason (dropdown)","why"]],
+    ["comment","Customer comment",0,"text",["comment","customer comment","remarks","notes","feedback"]],
+    ["qc_grade","Quality-check grade",0,"text",["qc","qc grade","grade","condition"]],
+    ["sku","Product SKU",0,"text",["sku","product","item"]]]},
+  "shipments": {"label":"Shipments","key":"order_id","desc":"One row per shipment","fields":[
+    ["order_id","Order number",1,"id",["order id","order no","order number","channel order id"]],
+    ["status","Delivery status",1,"text",["status","shipment status","current status"]],
+    ["awb","Tracking number (AWB)",0,"id",["awb","awb code","tracking","tracking number"]],
+    ["shipped_date","Shipped date",0,"date",["shipped date","pickup date","shipped on"]],
+    ["delivered_date","Delivered date",0,"date",["delivered date","delivered on","delivery date"]],
+    ["ship_cost","Shipping cost",0,"number",["freight","shipping cost","charges","freight charges"]],
+    ["pincode","Pin code",0,"text",["pincode","pin code","zip","postal code"]],
+    ["courier","Courier",0,"text",["courier","courier name","carrier"]]]},
+  "ads": {"label":"Ad spend","key":"ad_id","desc":"One row per ad per day","fields":[
+    ["date","Date",1,"date",["date","day","reporting starts"]],
+    ["ad_id","Ad ID",1,"id",["ad id","ad_id"]],
+    ["spend","Spend",1,"number",["spend","amount spent","amount spent (inr)","cost"]],
+    ["ad_name","Ad name",0,"text",["ad name","ad","creative"]],
+    ["platform_sales","Sales reported by platform",0,"number",["purchases conversion value","conversion value","purchase value","revenue"]],
+    ["platform","Platform",0,"text",["platform","publisher"]]]},
+  "messages": {"label":"Customer messages","key":"ticket_id","desc":"One row per ticket, chat or call note","fields":[
+    ["ticket_id","Ticket ID",1,"id",["ticket id","id","ticket","conversation id"]],
+    ["created_at","Created",1,"date",["created","created at","created time","date"]],
+    ["message","Message",1,"text",["message","description","body","text","subject","note"]],
+    ["order_id","Order number",0,"id",["order id","order no","order number","order"]],
+    ["contact","Phone or email",0,"text",["email","phone","contact","requester"]],
+    ["channel","Channel",0,"text",["channel","source","type"]]]},
+  "products": {"label":"Products","key":"sku","desc":"Product facts every claim is checked against","fields":[
+    ["sku","SKU",1,"id",["sku","product id","style id"]],
+    ["name","Name",1,"text",["name","product name","title"]],
+    ["price","Price",0,"number",["price","mrp"]],
+    ["unit_cost","Unit cost",0,"number",["cost","unit cost","cogs"]],
+    ["capacity_l","Capacity (litres)",0,"number",["litres","capacity","volume"]],
+    ["laptop_max","Laptop max (inch)",0,"number",["laptop","laptop max","laptop size"]]]},
+  "inventory": {"label":"Inventory","key":"sku","desc":"Stock on hand by SKU and colour","fields":[
+    ["sku","SKU",1,"id",["sku","product"]],
+    ["on_hand","Units on hand",1,"number",["on hand","stock","qty","quantity","available"]],
+    ["colour","Colour",0,"text",["colour","color"]],
+    ["date","Snapshot date",0,"date",["date","as of"]]]}
+ },
+ "metrics": [
+  {"id":"web_return_rate","name":"Website return rate","desc":"Returns ÷ delivered website orders","u":"%","dir":"down","num":"returns","den":"delivered","scope":{"ch":"web"},"owner":"growth"},
+  {"id":"rto_rate","name":"Never delivered (all)","desc":"Undelivered ÷ shipped orders","u":"%","dir":"down","num":"rto","den":"shipped","scope":{},"owner":"ops"},
+  {"id":"cod_rto","name":"COD orders never delivered","desc":"Undelivered COD ÷ shipped COD orders (website)","u":"%","dir":"down","num":"rto","den":"shipped","scope":{"ch":"web","pay":"cod"},"owner":"growth"},
+  {"id":"margin","name":"Profit margin","desc":"(Profit before ads − ad spend) ÷ sales kept","u":"%","dir":"up","num":"margin","den":"none","scope":{},"owner":"fin"},
+  {"id":"profit_per_ad","name":"Profit per ₹1 of ads","desc":"Profit before ads ÷ ad spend","u":"₹","dir":"up","num":"profit","den":"adspend","scope":{},"owner":"growth"},
+  {"id":"repeat_share","name":"Repeat-customer share","desc":"Orders from repeat customers ÷ all orders","u":"%","dir":"up","num":"repeat","den":"shipped","scope":{"ch":"web"},"owner":"growth"},
+  {"id":"unused_share","name":"Returns that come back unused","desc":"Grade-A returns ÷ returns","u":"%","dir":"down","num":"unused","den":"returns","scope":{},"owner":"ops"},
+  {"id":"clear_reason","name":"Returns with a clear reason","desc":"Returns with a usable reason ÷ returns (website)","u":"%","dir":"up","num":"clear","den":"returns","scope":{"ch":"web"},"owner":"cx"},
+  {"id":"damage_rate","name":"Damaged in delivery","desc":"Damage returns ÷ delivered orders","u":"%","dir":"down","num":"damage","den":"delivered","scope":{},"owner":"ops"},
+  {"id":"sales_kept","name":"Sales kept a week","desc":"Sales after returns and undelivered, per week","u":"₹","dir":"up","num":"kept","den":"week","scope":{},"owner":"lead"},
+  {"id":"stockout_days","name":"Stock-out days (best sellers)","desc":"Days a top product was out of stock this month — entered by Operations","u":"days","dir":"down","manual":true,"owner":"ops"}
+ ],
+ "measures": {
+  "shipped":"Orders shipped","delivered":"Orders delivered","returns":"Returns","rto":"Never delivered","unused":"Returns that came back unused",
+  "damage":"Damaged-in-delivery returns","expect":"\"Not what they expected\" returns","repeat":"Orders from repeat customers","newc":"Orders from first-time customers",
+  "cod":"Cash-on-delivery orders","kept":"Sales kept (₹)","profit":"Profit before ads (₹)","adspend":"Ad spend (₹)","clear":"Returns with a clear reason"
+ },
+ "templates": {
+  "retention": {"name":"Grow repeat purchases","icon":"repeat","col":"#34c759","why":"Most customers buy once. Winning a second order costs far less than finding a new customer — and repeat buyers return far fewer bags.","metric":"repeat_share","target":0.2,"teams":["growth","cx"],"sources":["shopify","whatsapp","klaviyo"],
+   "causes":[["First-time buyers from creator codes rarely buy again","Discount-led buyers may be deal-seekers, not fans."],["No follow-up after delivery","There is no planned message after the first order apart from the return survey."],["School-bag parents aren't offered other products","Repeat parents buy via WhatsApp but never see the adult range."]]},
+  "rto": {"name":"Cut undelivered COD orders","icon":"truck","col":"#ff9f0a","why":"Every cash-on-delivery order that isn't accepted wastes shipping both ways and locks stock for 8–10 days.","metric":"cod_rto","target":0.12,"teams":["growth","ops"],"sources":["shopify","shiprocket","whatsapp"],
+   "causes":[["Remote pin codes refuse far more","Undelivered orders are highest in tier-3 areas."],["No confirmation before shipping","Orders ship without checking the customer still wants them."]]},
+  "ads": {"name":"Make every ad pay back","icon":"spark","col":"#0a84ff","why":"Meta counts returned orders as sales. Budget should follow profit after returns, not reported sales.","metric":"profit_per_ad","target":1.0,"teams":["growth","fin"],"sources":["meta","google","shopify"],
+   "causes":[["Budget follows Meta-reported sales","Scale and stop rules use purchase value, not profit after returns."],["Creator discounts are too deep","15–20% codes eat most of the margin on each order."]]},
+  "stock": {"name":"Avoid stock-outs on best sellers","icon":"box","col":"#30b0c7","why":"Best sellers ran out while unused returns sat in transit. Every stock-out day is lost sales.","metric":"stockout_days","target":2,"teams":["ops"],"sources":["unicommerce","inventory"],
+   "causes":[["Returns in transit aren't counted as incoming stock","Planning ignores ~600 unused bags on their way back."],["Reorder points are set by gut feel","No rule links sales speed to reorder timing."]]},
+  "damage": {"name":"Reduce damaged deliveries","icon":"shield","col":"#ff375f","why":"Damaged bags come back as repairs or 40% discounts — the most expensive kind of return.","metric":"damage_rate","target":0.004,"teams":["ops"],"sources":["shiprocket","returns_sheet"],
+   "causes":[["One courier damages far more","Ekart's damage rate is about 1.7× the average."],["Thin poly-bag packaging","No inner box for structured bags."]]},
+  "custom": {"name":"","icon":"plus","col":"#86868b","why":"","metric":null,"target":null,"teams":[],"sources":[],"causes":[]}
+ },
+ "baseRules": ["Every claim about size, capacity or laptop fit must match the product facts","Customer care never makes returning harder","A fix is rolled out only after a fair test protects sales"]
+}
